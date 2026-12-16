@@ -30,6 +30,6 @@
         failOnStartupError: false
         reconnect:
           enabled: true
-          initialDelayMs: 1000
-          maxDelayMs: 30000
+          initialDelayMs: 500
+          maxDelayMs: 5000
           maxAttempts: 20

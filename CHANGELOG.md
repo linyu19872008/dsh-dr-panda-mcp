@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.0
+
+- Fixed doctor `plugin version: unknown` by reading the package's own `package.json` with the correct root path.
+- Fixed doctor false "no tools" report: use DSH `tools.getAll()` with legacy `tools.list()` fallback; surface registry errors instead of swallowing them.
+- Doctor now separates direct health/initialize probes from bridge tool registration, explains startup reconnect windows, and emits state-specific next steps only.
+- Plugin settings page now includes DrPanda MCP setup guidance, token/URL hints, docs link, and post-save usage steps.
+- Marketplace and README copy now lead with troubleshooting outcomes, explain the 2-step setup, and link to DrPanda installation/configuration.
+- Tuned bridge reconnect backoff (500ms initial, 5s max) to shorten tool-availability gaps.
+- Expanded tests to cover the current DSH tools service contract and doctor report states.
+
 ## 0.2.0
 
 - Plugin detail page + Settings → DrPanda MCP form for MCP URL and Bearer Token.
